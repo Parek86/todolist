@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini To-Do</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app" role="application" aria-labelledby="title">
+    <header>
+      <h1 id="title">Mini To-Do (HTML + CSS + JS)</h1>
+    </header>
+
+    <main>
+      <form id="form" autocomplete="off" aria-describedby="hint">
+        <input id="task" name="task" type="text" placeholder="Írj be egy feladatot…" required />
+        <button id="addBtn" type="submit" aria-disabled="true">Hozzáadás</button>
+        <small id="hint">Enter: hozzáadás • Katt a jelölőre: kész • X: törlés</small>
+      </form>
+
+      <section class="controls">
+        <div><strong id="count">0</strong> feladat</div>
+        <div>
+          <button id="clearDone" class="danger">Kész törlése</button>
+          <button id="clearAll" class="danger">Összes törlése</button>
+        </div>
+      </section>
+
+      <ul id="list" class="list" aria-live="polite" aria-relevant="additions removals"></ul>
+    </main>
+
+    <footer>
+      <small>Mentés: localStorage • Reszponzív • Hozzáférhető</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
